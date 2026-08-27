@@ -1,0 +1,6 @@
+interface:
+  display_name: "Forecast Narrative"
+  short_description: "Explain forecast movement, risk, and upside"
+  default_prompt: "Use $forecast-narrative to explain forecast movement, risk, and upside."
+policy:
+  allow_implicit_invocation: true

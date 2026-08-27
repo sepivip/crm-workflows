@@ -1,0 +1,6 @@
+interface:
+  display_name: "Draft Outreach"
+  short_description: "Draft relevant, evidence-grounded outreach"
+  default_prompt: "Use $draft-outreach to draft relevant, evidence-grounded outreach."
+policy:
+  allow_implicit_invocation: true

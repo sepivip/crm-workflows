@@ -1,0 +1,6 @@
+interface:
+  display_name: "Inbox Sweep"
+  short_description: "Triage customer email and open commitments"
+  default_prompt: "Use $inbox-sweep to triage customer email and open commitments."
+policy:
+  allow_implicit_invocation: true

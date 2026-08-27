@@ -1,0 +1,6 @@
+interface:
+  display_name: "Customer Health"
+  short_description: "Assess customer health with explainable evidence"
+  default_prompt: "Use $customer-health to assess customer health with explainable evidence."
+policy:
+  allow_implicit_invocation: true

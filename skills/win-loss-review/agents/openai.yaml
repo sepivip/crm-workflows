@@ -1,0 +1,6 @@
+interface:
+  display_name: "Win-Loss Review"
+  short_description: "Analyze win-loss evidence and learning"
+  default_prompt: "Use $win-loss-review to analyze win-loss evidence and learning."
+policy:
+  allow_implicit_invocation: true

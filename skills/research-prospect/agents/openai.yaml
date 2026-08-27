@@ -1,0 +1,6 @@
+interface:
+  display_name: "Research Prospect"
+  short_description: "Research prospects with attributable sources"
+  default_prompt: "Use $research-prospect to research prospects with attributable sources."
+policy:
+  allow_implicit_invocation: true

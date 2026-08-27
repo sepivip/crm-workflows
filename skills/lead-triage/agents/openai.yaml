@@ -1,0 +1,6 @@
+interface:
+  display_name: "Lead Triage"
+  short_description: "Prioritize and route leads transparently"
+  default_prompt: "Use $lead-triage to prioritize and route leads transparently."
+policy:
+  allow_implicit_invocation: true

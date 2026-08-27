@@ -1,0 +1,6 @@
+interface:
+  display_name: "Update Opportunity"
+  short_description: "Propose and apply evidence-backed deal updates"
+  default_prompt: "Use $update-opportunity to propose and apply evidence-backed deal updates."
+policy:
+  allow_implicit_invocation: true

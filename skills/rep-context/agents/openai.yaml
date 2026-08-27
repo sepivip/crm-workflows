@@ -1,0 +1,6 @@
+interface:
+  display_name: "Rep Context"
+  short_description: "Give sellers fast, relevant CRM context"
+  default_prompt: "Use $rep-context to give sellers fast, relevant CRM context."
+policy:
+  allow_implicit_invocation: true

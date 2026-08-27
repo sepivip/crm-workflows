@@ -1,0 +1,6 @@
+interface:
+  display_name: "Call Prep"
+  short_description: "Prepare a focused customer call brief"
+  default_prompt: "Use $call-prep to prepare a focused customer call brief."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,32 @@
+{
+  "name": "crm-workflows",
+  "version": "0.1.0",
+  "description": "CRM-agnostic sales workflows for planning, deal execution, growth, meeting preparation, and data governance.",
+  "author": {
+    "name": "Beka Zakaidze",
+    "email": "bekaz@adwise.ge",
+    "url": "https://github.com/sepivip"
+  },
+  "homepage": "https://github.com/sepivip/crm-workflows#readme",
+  "repository": "https://github.com/sepivip/crm-workflows",
+  "license": "MIT",
+  "keywords": ["agent-skills", "crm", "sales", "revenue-operations", "workflows"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "CRM Workflows",
+    "shortDescription": "CRM-neutral workflows for revenue teams",
+    "longDescription": "Plan the day, inspect pipeline, advance deals, grow accounts, prepare for customer conversations, and improve CRM data without assuming a specific CRM vendor or schema.",
+    "developerName": "Beka Zakaidze",
+    "category": "Productivity",
+    "capabilities": ["CRM analysis", "Sales planning", "Review-gated actions"],
+    "websiteURL": "https://github.com/sepivip/crm-workflows",
+    "brandColor": "#6C5CE7",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/logo.svg",
+    "defaultPrompt": [
+      "Brief me on today's pipeline priorities.",
+      "Review this deal and recommend next steps.",
+      "Check my CRM data for hygiene issues."
+    ]
+  }
+}

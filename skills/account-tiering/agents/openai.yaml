@@ -1,0 +1,6 @@
+interface:
+  display_name: "Account Tiering"
+  short_description: "Tier accounts with transparent criteria"
+  default_prompt: "Use $account-tiering to tier accounts with transparent criteria."
+policy:
+  allow_implicit_invocation: true

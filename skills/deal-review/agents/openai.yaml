@@ -1,0 +1,6 @@
+interface:
+  display_name: "Deal Review"
+  short_description: "Diagnose one deal and recommend strategy"
+  default_prompt: "Use $deal-review to diagnose one deal and recommend strategy."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Pipeline Review"
+  short_description: "Review pipeline quality, movement, and risk"
+  default_prompt: "Use $pipeline-review to review pipeline quality, movement, and risk."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,33 @@
+name: Workflow request
+description: Propose a new workflow or a focused improvement.
+title: "[Workflow]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Revenue workflow problem
+      description: What job should the agent perform, and for whom?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Required evidence
+      description: What CRM-neutral records or authorized sources should support the result?
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Reviewable output
+      description: What should the user receive before any action occurs?
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and side effects
+      description: Note identity, privacy, write, send, scheduling, or bulk-operation risks.
+    validations:
+      required: true

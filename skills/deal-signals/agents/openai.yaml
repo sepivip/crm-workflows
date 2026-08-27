@@ -1,0 +1,6 @@
+interface:
+  display_name: "Deal Signals"
+  short_description: "Surface material changes across active deals"
+  default_prompt: "Use $deal-signals to surface material changes across active deals."
+policy:
+  allow_implicit_invocation: true

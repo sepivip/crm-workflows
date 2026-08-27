@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">CRM Workflows icon</title>
+  <desc id="desc">A connected route through three customer relationship nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="24" y1="18" x2="232" y2="238" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17152F"/>
+      <stop offset="0.55" stop-color="#4338A8"/>
+      <stop offset="1" stop-color="#6C5CE7"/>
+    </linearGradient>
+    <linearGradient id="route" x1="60" y1="62" x2="196" y2="194" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B8FFF1"/>
+      <stop offset="1" stop-color="#54E0C7"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0D0B21" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#bg)"/>
+  <path d="M60 72h60c29 0 52 23 52 52s-23 52-52 52H88" fill="none" stroke="url(#route)" stroke-width="17" stroke-linecap="round"/>
+  <path d="m74 155-22 21 22 21" fill="none" stroke="#B8FFF1" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#FFF" stroke="#54E0C7" stroke-width="7" filter="url(#shadow)">
+    <circle cx="60" cy="72" r="20"/>
+    <circle cx="172" cy="124" r="20"/>
+    <circle cx="88" cy="176" r="20"/>
+  </g>
+</svg>

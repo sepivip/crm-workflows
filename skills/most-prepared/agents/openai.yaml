@@ -1,0 +1,6 @@
+interface:
+  display_name: "Most Prepared"
+  short_description: "Build a comprehensive meeting intelligence brief"
+  default_prompt: "Use $most-prepared to build a comprehensive meeting intelligence brief."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Expansion Whitespace"
+  short_description: "Find evidence-based account whitespace"
+  default_prompt: "Use $expansion-whitespace to find evidence-based account whitespace."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,20 @@
+{
+  "name": "crm-workflows",
+  "interface": {
+    "displayName": "CRM Workflows"
+  },
+  "plugins": [
+    {
+      "name": "crm-workflows",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/sepivip/crm-workflows.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

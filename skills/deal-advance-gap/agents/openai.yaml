@@ -1,0 +1,6 @@
+interface:
+  display_name: "Deal Advance Gap"
+  short_description: "Find what blocks the next deal stage"
+  default_prompt: "Use $deal-advance-gap to find what blocks the next deal stage."
+policy:
+  allow_implicit_invocation: true

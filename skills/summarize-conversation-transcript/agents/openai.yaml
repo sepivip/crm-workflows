@@ -1,0 +1,6 @@
+interface:
+  display_name: "Summarize Conversation Transcript"
+  short_description: "Turn transcripts into CRM-ready outcomes"
+  default_prompt: "Use $summarize-conversation-transcript to turn transcripts into CRM-ready outcomes."
+policy:
+  allow_implicit_invocation: true

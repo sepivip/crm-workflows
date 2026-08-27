@@ -1,0 +1,6 @@
+interface:
+  display_name: "Account Plan"
+  short_description: "Create a strategic, evidence-backed account plan"
+  default_prompt: "Use $account-plan to create a strategic, evidence-backed account plan."
+policy:
+  allow_implicit_invocation: true

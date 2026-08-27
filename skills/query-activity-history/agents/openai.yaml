@@ -1,0 +1,6 @@
+interface:
+  display_name: "Query Activity History"
+  short_description: "Retrieve a clear CRM activity timeline"
+  default_prompt: "Use $query-activity-history to retrieve a clear CRM activity timeline."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Customer Voice"
+  short_description: "Synthesize customer language and themes"
+  default_prompt: "Use $customer-voice to synthesize customer language and themes."
+policy:
+  allow_implicit_invocation: true

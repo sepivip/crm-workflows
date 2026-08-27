@@ -1,0 +1,6 @@
+interface:
+  display_name: "Weekly Recap"
+  short_description: "Summarize weekly progress and next steps"
+  default_prompt: "Use $weekly-recap to summarize weekly progress and next steps."
+policy:
+  allow_implicit_invocation: true

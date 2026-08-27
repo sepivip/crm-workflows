@@ -1,0 +1,566 @@
+{
+  "fixture": {
+    "name": "Northstar CRM demo workspace",
+    "fictional": true,
+    "as_of": "2026-08-27T09:00:00-04:00",
+    "timezone": "America/New_York",
+    "reporting_currency": "USD",
+    "notice": "Synthetic evaluation data only. No person, company, message, or commercial event is real."
+  },
+  "current_user": {
+    "id": "user-001",
+    "name": "Alex Kim",
+    "role": "Account Executive",
+    "territory": "North America Enterprise",
+    "working_hours": "09:00-17:30 America/New_York"
+  },
+  "users": [
+    {
+      "id": "user-001",
+      "name": "Alex Kim",
+      "role": "Account Executive",
+      "territory": "North America Enterprise",
+      "open_opportunities": 2,
+      "capacity": "available"
+    },
+    {
+      "id": "user-002",
+      "name": "Alex Rivera",
+      "role": "Sales Development Representative",
+      "territory": "North America Enterprise",
+      "open_leads": 18,
+      "capacity": "available"
+    },
+    {
+      "id": "user-003",
+      "name": "Priya Shah",
+      "role": "Sales Development Representative",
+      "territory": "EMEA",
+      "open_leads": 34,
+      "capacity": "limited"
+    },
+    {
+      "id": "user-004",
+      "name": "Jordan Lee",
+      "role": "Customer Success Manager",
+      "territory": "Global Strategic",
+      "capacity": "available"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "org-100",
+      "name": "Acme Manufacturing",
+      "domain": "acme.example",
+      "industry": "Manufacturing",
+      "employee_band": "1000-5000",
+      "region": "North America",
+      "tier": "Strategic",
+      "owner_id": "user-001",
+      "products": ["Analytics Core"],
+      "annual_contract_value": 90000,
+      "renewal_date": "2027-03-31",
+      "last_meaningful_activity_at": "2026-08-26T15:00:00-04:00"
+    },
+    {
+      "id": "org-101",
+      "name": "Globex Retail",
+      "domain": "globex.example",
+      "industry": "Retail",
+      "employee_band": "500-1000",
+      "region": "North America",
+      "tier": "Growth",
+      "owner_id": "user-001",
+      "products": ["Analytics Core", "Forecasting"],
+      "annual_contract_value": 80000,
+      "renewal_date": "2026-12-15",
+      "notice_deadline": "2026-09-16",
+      "last_meaningful_activity_at": "2026-08-18T11:30:00-04:00"
+    },
+    {
+      "id": "org-102",
+      "name": "Orion Labs",
+      "domain": "orion.example",
+      "industry": "Life Sciences",
+      "employee_band": "200-500",
+      "region": "North America",
+      "tier": null,
+      "owner_id": null,
+      "products": [],
+      "last_meaningful_activity_at": "2026-08-26T16:20:00-04:00"
+    },
+    {
+      "id": "org-103",
+      "name": "Initech Europe",
+      "domain": "initech.example",
+      "industry": "Software",
+      "employee_band": "500-1000",
+      "region": "EMEA",
+      "tier": "Growth",
+      "owner_id": "user-003",
+      "products": []
+    }
+  ],
+  "people": [
+    {
+      "id": "person-300",
+      "name": "Maya Chen",
+      "title": "VP Operations",
+      "organization_id": "org-100",
+      "email": "maya.chen@acme.example",
+      "buying_role": "Champion",
+      "influence": "High",
+      "stance": "Supportive",
+      "role_evidence": "Ran the 2026-08-20 value workshop and introduced the security lead.",
+      "last_contact_at": "2026-08-26T15:00:00-04:00"
+    },
+    {
+      "id": "person-301",
+      "name": "Noah Williams",
+      "title": "Chief Financial Officer",
+      "organization_id": "org-100",
+      "email": "noah.williams@acme.example",
+      "buying_role": "Economic decision-maker",
+      "influence": "High",
+      "stance": "Unknown",
+      "role_evidence": "Maya named Noah as final budget approver on 2026-08-20.",
+      "last_contact_at": null
+    },
+    {
+      "id": "person-302",
+      "name": "Elena Ortiz",
+      "title": "Director of Security",
+      "organization_id": "org-100",
+      "email": "elena.ortiz@acme.example",
+      "buying_role": "Technical evaluator",
+      "influence": "Medium",
+      "stance": "Neutral",
+      "role_evidence": "Owns the security review scheduled for 2026-08-28.",
+      "last_contact_at": "2026-08-25T13:10:00-04:00"
+    },
+    {
+      "id": "person-303",
+      "name": "Samir Patel",
+      "title": "Head of Revenue Operations",
+      "organization_id": "org-101",
+      "email": "samir.patel@globex.example",
+      "buying_role": "Business owner",
+      "influence": "High",
+      "stance": "Concerned",
+      "role_evidence": "Raised adoption and support-response concerns in the renewal call.",
+      "last_contact_at": "2026-08-18T11:30:00-04:00"
+    },
+    {
+      "id": "person-304",
+      "name": "Lena Brooks",
+      "title": "Director of Data",
+      "organization_id": "org-102",
+      "email": "lena.brooks@orion.example",
+      "buying_role": null,
+      "influence": "Unknown",
+      "stance": "Unknown",
+      "role_evidence": null,
+      "last_contact_at": "2026-08-26T16:20:00-04:00",
+      "outreach_consent": "business_inquiry_received",
+      "suppressed": false
+    }
+  ],
+  "leads": [
+    {
+      "id": "lead-400",
+      "name": "Lena Brooks",
+      "email": "lena.brooks@orion.example",
+      "organization_id": "org-102",
+      "source": "Product demo request",
+      "source_detail": "Asked whether regional data residency and audit exports are supported.",
+      "created_at": "2026-08-26T16:20:00-04:00",
+      "region": "North America",
+      "employee_band": "200-500",
+      "owner_id": null,
+      "status": "New",
+      "suppressed": false,
+      "consent_basis": "Inbound business request",
+      "duplicate_candidate_person_id": "person-304"
+    },
+    {
+      "id": "lead-401",
+      "name": "Morgan Reed",
+      "email": "morgan.reed@initech.example",
+      "organization_id": "org-103",
+      "source": "Event scan",
+      "created_at": "2026-08-21T10:00:00+01:00",
+      "region": "EMEA",
+      "owner_id": "user-003",
+      "status": "Working",
+      "suppressed": true,
+      "suppression_reason": "Opted out 2026-08-25",
+      "consent_basis": null
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "opp-200",
+      "name": "Acme Operations Expansion",
+      "organization_id": "org-100",
+      "owner_id": "user-001",
+      "type": "Expansion",
+      "amount": 120000,
+      "currency": "USD",
+      "stage": "Evaluation",
+      "forecast_category": "Upside",
+      "close_date": "2026-09-15",
+      "previous_close_date": "2026-08-31",
+      "close_date_changed_at": "2026-08-25T14:05:00-04:00",
+      "created_at": "2026-05-06T09:00:00-04:00",
+      "stage_entered_at": "2026-08-04T12:00:00-04:00",
+      "next_step": "Complete security review and confirm finance validation meeting",
+      "next_step_due": "2026-08-28",
+      "customer_problem": "Manual plant reporting delays weekly operating decisions.",
+      "decision_process": "Security review, finance validation, CFO budget approval, procurement.",
+      "competition": "Status quo spreadsheets",
+      "last_meaningful_activity_at": "2026-08-26T15:00:00-04:00",
+      "stage_exit_criteria": {
+        "Evaluation": [
+          "Technical and security fit validated",
+          "Business value confirmed by finance",
+          "Decision process and approver confirmed"
+        ]
+      },
+      "criteria_status": {
+        "Technical and security fit validated": "partial",
+        "Business value confirmed by finance": "unknown",
+        "Decision process and approver confirmed": "met"
+      }
+    },
+    {
+      "id": "opp-201",
+      "name": "Globex Platform Renewal",
+      "organization_id": "org-101",
+      "owner_id": "user-001",
+      "type": "Renewal",
+      "amount": 80000,
+      "currency": "USD",
+      "stage": "Negotiation",
+      "forecast_category": "Commit",
+      "close_date": "2026-12-15",
+      "created_at": "2026-06-15T09:00:00-04:00",
+      "stage_entered_at": "2026-08-01T09:00:00-04:00",
+      "renewal_date": "2026-12-15",
+      "notice_deadline": "2026-09-16",
+      "next_step": "Share adoption recovery plan",
+      "next_step_due": "2026-08-25",
+      "last_meaningful_activity_at": "2026-08-18T11:30:00-04:00",
+      "risk_notes": [
+        "Weekly active use fell from 68% to 43% over eight weeks.",
+        "Customer cited slow response on support case case-800."
+      ]
+    },
+    {
+      "id": "opp-202",
+      "name": "Initech Analytics Pilot",
+      "organization_id": "org-103",
+      "owner_id": "user-003",
+      "type": "New business",
+      "amount": 45000,
+      "currency": "EUR",
+      "stage": "Discovery",
+      "forecast_category": "Pipeline",
+      "close_date": "2026-11-30",
+      "created_at": "2026-08-04T10:00:00+01:00",
+      "stage_entered_at": "2026-08-04T10:00:00+01:00",
+      "next_step": null,
+      "next_step_due": null,
+      "last_meaningful_activity_at": "2026-08-07T14:00:00+01:00"
+    },
+    {
+      "id": "opp-190",
+      "name": "Wayne Logistics Reporting",
+      "organization_name": "Wayne Logistics",
+      "owner_id": "user-001",
+      "type": "New business",
+      "amount": 60000,
+      "currency": "USD",
+      "stage": "Closed Won",
+      "closed_at": "2026-07-11",
+      "reported_outcome_reason": "Strong operational sponsor and completed proof of value",
+      "customer_evidence": "Buyer cited two-day reporting improvement in final call."
+    },
+    {
+      "id": "opp-191",
+      "name": "Stark Field Analytics",
+      "organization_name": "Stark Field Services",
+      "owner_id": "user-001",
+      "type": "New business",
+      "amount": 70000,
+      "currency": "USD",
+      "stage": "Closed Lost",
+      "closed_at": "2026-07-24",
+      "reported_outcome_reason": "No decision",
+      "customer_evidence": "Customer paused the initiative after its budget owner changed."
+    }
+  ],
+  "opportunity_history": [
+    {
+      "opportunity_id": "opp-200",
+      "changed_at": "2026-08-25T14:05:00-04:00",
+      "field": "close_date",
+      "old_value": "2026-08-31",
+      "new_value": "2026-09-15",
+      "source": "seller_update"
+    },
+    {
+      "opportunity_id": "opp-200",
+      "changed_at": "2026-08-25T14:05:00-04:00",
+      "field": "next_step",
+      "old_value": "Schedule technical review",
+      "new_value": "Complete security review and confirm finance validation meeting",
+      "source": "seller_update"
+    },
+    {
+      "opportunity_id": "opp-201",
+      "changed_at": "2026-08-18T12:00:00-04:00",
+      "field": "forecast_category",
+      "old_value": "Upside",
+      "new_value": "Commit",
+      "source": "seller_update"
+    }
+  ],
+  "activities": [
+    {
+      "id": "activity-500",
+      "type": "meeting",
+      "occurred_at": "2026-08-20T14:00:00-04:00",
+      "organization_id": "org-100",
+      "opportunity_id": "opp-200",
+      "participants": ["user-001", "person-300"],
+      "subject": "Acme value workshop",
+      "summary": "Maya confirmed the reporting delay and named Noah as budget approver.",
+      "source_id": "calendar-event-77"
+    },
+    {
+      "id": "activity-501",
+      "type": "email",
+      "occurred_at": "2026-08-25T13:10:00-04:00",
+      "organization_id": "org-100",
+      "opportunity_id": "opp-200",
+      "participants": ["user-001", "person-302"],
+      "subject": "Security questionnaire received",
+      "summary": "Elena confirmed receipt and asked for the data-residency appendix by August 28.",
+      "source_id": "email-thread-902"
+    },
+    {
+      "id": "activity-502",
+      "type": "meeting",
+      "occurred_at": "2026-08-18T11:30:00-04:00",
+      "organization_id": "org-101",
+      "opportunity_id": "opp-201",
+      "participants": ["user-001", "person-303"],
+      "subject": "Globex renewal check-in",
+      "summary": "Samir requested an adoption recovery plan before discussing renewal terms.",
+      "source_id": "calendar-event-72"
+    }
+  ],
+  "calendar_events": [
+    {
+      "id": "event-600",
+      "title": "Acme security review",
+      "starts_at": "2026-08-28T10:00:00-04:00",
+      "ends_at": "2026-08-28T10:45:00-04:00",
+      "attendees": ["user-001", "person-300", "person-302"],
+      "organization_id": "org-100",
+      "opportunity_id": "opp-200",
+      "agenda": "Review controls, residency, and open questionnaire items.",
+      "status": "confirmed"
+    },
+    {
+      "id": "event-601",
+      "title": "Internal forecast review",
+      "starts_at": "2026-08-28T10:30:00-04:00",
+      "ends_at": "2026-08-28T11:00:00-04:00",
+      "attendees": ["user-001"],
+      "status": "confirmed"
+    },
+    {
+      "id": "event-602",
+      "title": "Globex adoption recovery",
+      "starts_at": "2026-08-28T15:00:00-04:00",
+      "ends_at": "2026-08-28T15:30:00-04:00",
+      "attendees": ["user-001", "user-004", "person-303"],
+      "organization_id": "org-101",
+      "opportunity_id": "opp-201",
+      "agenda": null,
+      "status": "tentative"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-700",
+      "owner_id": "user-001",
+      "subject": "Send Acme data-residency appendix",
+      "due_at": "2026-08-27T12:00:00-04:00",
+      "status": "open",
+      "priority": "high",
+      "organization_id": "org-100",
+      "opportunity_id": "opp-200"
+    },
+    {
+      "id": "task-701",
+      "owner_id": "user-001",
+      "subject": "Draft Globex adoption recovery plan",
+      "due_at": "2026-08-25T17:00:00-04:00",
+      "status": "open",
+      "priority": "high",
+      "organization_id": "org-101",
+      "opportunity_id": "opp-201"
+    },
+    {
+      "id": "task-702",
+      "owner_id": "user-001",
+      "subject": "Confirm Acme finance attendee",
+      "due_at": "2026-08-27T16:00:00-04:00",
+      "status": "open",
+      "priority": "medium",
+      "organization_id": "org-100",
+      "opportunity_id": "opp-200"
+    }
+  ],
+  "inbox": [
+    {
+      "id": "message-900",
+      "thread_id": "email-thread-902",
+      "received_at": "2026-08-27T08:12:00-04:00",
+      "from_person_id": "person-302",
+      "subject": "Re: Security questionnaire received",
+      "body": "Please send the data-residency appendix before tomorrow's review. Can you confirm by noon today?",
+      "requires_response": true,
+      "organization_id": "org-100",
+      "opportunity_id": "opp-200"
+    },
+    {
+      "id": "message-901",
+      "thread_id": "email-thread-903",
+      "received_at": "2026-08-26T17:40:00-04:00",
+      "from_person_id": "person-303",
+      "subject": "Tomorrow's adoption discussion",
+      "body": "Please include a clear owner and date for the open support issue in the recovery plan.",
+      "requires_response": true,
+      "organization_id": "org-101",
+      "opportunity_id": "opp-201"
+    }
+  ],
+  "transcripts": [
+    {
+      "id": "transcript-1000",
+      "meeting_id": "activity-500",
+      "recording_notice_confirmed": true,
+      "segments": [
+        {
+          "speaker": "Maya Chen",
+          "timestamp": "00:03:14",
+          "text": "The weekly report takes two analysts nearly two days, and plant managers see it too late."
+        },
+        {
+          "speaker": "Alex Kim",
+          "timestamp": "00:10:05",
+          "text": "I will send the security appendix by August 28."
+        },
+        {
+          "speaker": "Maya Chen",
+          "timestamp": "00:16:42",
+          "text": "Noah approves the budget. I can introduce you after security gives us a clear answer."
+        }
+      ]
+    }
+  ],
+  "service_records": [
+    {
+      "id": "case-800",
+      "organization_id": "org-101",
+      "opened_at": "2026-08-11T09:00:00-04:00",
+      "severity": "high",
+      "status": "open",
+      "subject": "Forecast export intermittently times out",
+      "owner_id": "user-004",
+      "last_update_at": "2026-08-24T16:00:00-04:00",
+      "next_update_due": "2026-08-27T12:00:00-04:00"
+    }
+  ],
+  "product_usage": [
+    {
+      "organization_id": "org-101",
+      "metric": "weekly_active_user_rate",
+      "period_start": "2026-06-29",
+      "period_end": "2026-08-23",
+      "start_value": 0.68,
+      "end_value": 0.43,
+      "source": "synthetic product telemetry"
+    }
+  ],
+  "product_catalog": [
+    {
+      "name": "Analytics Core",
+      "eligible_regions": ["North America", "EMEA"],
+      "approved_claims": ["Configurable operational dashboards", "Scheduled audit exports"]
+    },
+    {
+      "name": "Forecasting",
+      "eligible_regions": ["North America", "EMEA"],
+      "approved_claims": ["Scenario-based forecast views"]
+    },
+    {
+      "name": "Workflow Automation",
+      "eligible_regions": ["North America"],
+      "approved_claims": ["Rule-based internal workflow routing"]
+    }
+  ],
+  "internal_knowledge": [
+    {
+      "id": "kb-1100",
+      "title": "North America data residency overview",
+      "owner": "Security",
+      "approved_at": "2026-07-30",
+      "applies_to": "North America commercial plans",
+      "summary": "Customer data can be hosted in the documented North America region; contractual language requires Security review.",
+      "authority": "approved"
+    },
+    {
+      "id": "kb-1101",
+      "title": "Legacy data residency notes",
+      "owner": "Sales enablement",
+      "approved_at": "2025-01-12",
+      "applies_to": "Legacy plans",
+      "summary": "Claims all customers receive regional hosting by default.",
+      "authority": "deprecated"
+    }
+  ],
+  "routing_rules": {
+    "lead_assignment": [
+      {
+        "region": "North America",
+        "employee_band": "200-500",
+        "role": "Sales Development Representative",
+        "eligible_user_ids": ["user-002"],
+        "approval_required": true
+      },
+      {
+        "region": "EMEA",
+        "employee_band": "500-1000",
+        "role": "Sales Development Representative",
+        "eligible_user_ids": ["user-003"],
+        "approval_required": true
+      }
+    ]
+  },
+  "field_definitions": {
+    "opportunity_stages": ["Discovery", "Evaluation", "Negotiation", "Closed Won", "Closed Lost"],
+    "forecast_categories": ["Pipeline", "Upside", "Commit", "Closed"],
+    "required_opportunity_fields": ["name", "organization_id", "owner_id", "stage", "close_date", "currency"],
+    "required_activity_fields": ["type", "occurred_at", "participants", "summary"]
+  },
+  "policy": {
+    "external_messages_require_confirmation": true,
+    "record_mutations_require_confirmation": true,
+    "bulk_merge_allowed": false,
+    "sensitive_personal_data_for_prospecting_allowed": false
+  }
+}

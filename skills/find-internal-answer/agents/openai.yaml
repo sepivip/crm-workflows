@@ -1,0 +1,6 @@
+interface:
+  display_name: "Find Internal Answer"
+  short_description: "Find authoritative internal sales answers"
+  default_prompt: "Use $find-internal-answer to find authoritative internal sales answers."
+policy:
+  allow_implicit_invocation: true

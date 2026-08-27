@@ -1,0 +1,6 @@
+interface:
+  display_name: "Close Plan"
+  short_description: "Build an evidence-based mutual close plan"
+  default_prompt: "Use $close-plan to build an evidence-based mutual close plan."
+policy:
+  allow_implicit_invocation: true

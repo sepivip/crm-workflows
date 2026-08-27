@@ -1,0 +1,6 @@
+interface:
+  display_name: "Daily Briefing"
+  short_description: "Build a prioritized seller plan for today"
+  default_prompt: "Use $daily-briefing to build a prioritized seller plan for today."
+policy:
+  allow_implicit_invocation: true

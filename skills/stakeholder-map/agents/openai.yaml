@@ -1,0 +1,6 @@
+interface:
+  display_name: "Stakeholder Map"
+  short_description: "Map stakeholders, influence, and coverage gaps"
+  default_prompt: "Use $stakeholder-map to map stakeholders, influence, and coverage gaps."
+policy:
+  allow_implicit_invocation: true

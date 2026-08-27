@@ -1,0 +1,6 @@
+interface:
+  display_name: "Call Follow-up"
+  short_description: "Turn completed calls into reviewed follow-up"
+  default_prompt: "Use $call-follow-up to turn completed calls into reviewed follow-up."
+policy:
+  allow_implicit_invocation: true

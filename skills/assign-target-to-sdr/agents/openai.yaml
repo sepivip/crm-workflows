@@ -1,0 +1,6 @@
+interface:
+  display_name: "Assign Target to SDR"
+  short_description: "Route targets using explicit ownership rules"
+  default_prompt: "Use $assign-target-to-sdr to route targets using explicit ownership rules."
+policy:
+  allow_implicit_invocation: true

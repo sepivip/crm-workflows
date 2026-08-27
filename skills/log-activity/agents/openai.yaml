@@ -1,0 +1,6 @@
+interface:
+  display_name: "Log Activity"
+  short_description: "Log interactions to the correct CRM records"
+  default_prompt: "Use $log-activity to log interactions to the correct CRM records."
+policy:
+  allow_implicit_invocation: true

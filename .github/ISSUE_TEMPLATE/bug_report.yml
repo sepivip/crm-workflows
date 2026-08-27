@@ -1,0 +1,52 @@
+name: Bug report
+description: Report incorrect routing, unsafe behavior, or a packaging problem.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Please use synthetic or redacted data. Never paste credentials or customer records.
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      description: Which skill was selected or expected?
+      placeholder: deal-review
+  - type: dropdown
+    id: host
+    attributes:
+      label: Host
+      options:
+        - OpenAI Codex or ChatGPT
+        - Claude Code
+        - Gemini CLI
+        - GitHub Copilot
+        - Another Agent Skills host
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Synthetic reproduction
+      description: Provide a minimal prompt and fictional input that reproduce the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed credentials, personal data, and real customer information.
+          required: true

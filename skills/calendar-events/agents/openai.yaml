@@ -1,0 +1,6 @@
+interface:
+  display_name: "Calendar Events"
+  short_description: "Connect upcoming meetings to CRM context"
+  default_prompt: "Use $calendar-events to connect upcoming meetings to CRM context."
+policy:
+  allow_implicit_invocation: true

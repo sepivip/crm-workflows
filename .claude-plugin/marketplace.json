@@ -1,0 +1,29 @@
+{
+  "name": "crm-workflows",
+  "owner": {
+    "name": "Beka Zakaidze",
+    "email": "bekaz@adwise.ge",
+    "url": "https://github.com/sepivip"
+  },
+  "description": "Portable, evidence-first CRM workflows for revenue teams.",
+  "version": "0.1.0",
+  "plugins": [
+    {
+      "name": "crm-workflows",
+      "source": {
+        "source": "github",
+        "repo": "sepivip/crm-workflows"
+      },
+      "description": "36 CRM-neutral, evidence-first sales workflows built on Agent Skills.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Beka Zakaidze"
+      },
+      "homepage": "https://github.com/sepivip/crm-workflows#readme",
+      "repository": "https://github.com/sepivip/crm-workflows",
+      "license": "MIT",
+      "category": "Productivity",
+      "tags": ["crm", "sales", "revenue-operations", "agent-skills"]
+    }
+  ]
+}

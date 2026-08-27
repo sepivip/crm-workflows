@@ -1,0 +1,6 @@
+interface:
+  display_name: "Handle Objection"
+  short_description: "Prepare grounded responses to buyer objections"
+  default_prompt: "Use $handle-objection to prepare grounded responses to buyer objections."
+policy:
+  allow_implicit_invocation: true

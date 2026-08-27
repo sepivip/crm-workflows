@@ -1,0 +1,6 @@
+interface:
+  display_name: "CRM Hygiene Check"
+  short_description: "Audit CRM quality and propose safe fixes"
+  default_prompt: "Use $crm-hygiene-check to audit CRM quality and propose safe fixes."
+policy:
+  allow_implicit_invocation: true

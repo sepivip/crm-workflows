@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">CRM Workflows</title>
+  <desc id="desc">Evidence-first sales workflows for any Agent Skills-compatible assistant.</desc>
+  <defs>
+    <linearGradient id="mark" x1="30" y1="25" x2="245" y2="245" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17152F"/>
+      <stop offset="0.6" stop-color="#4338A8"/>
+      <stop offset="1" stop-color="#6C5CE7"/>
+    </linearGradient>
+    <linearGradient id="route" x1="70" y1="68" x2="205" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B8FFF1"/>
+      <stop offset="1" stop-color="#54E0C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="32" fill="#FAFAFF"/>
+  <rect x="28" y="28" width="224" height="224" rx="54" fill="url(#mark)"/>
+  <path d="M76 88h56c27 0 48 21 48 48s-21 48-48 48H100" fill="none" stroke="url(#route)" stroke-width="15" stroke-linecap="round"/>
+  <path d="m86 164-20 20 20 20" fill="none" stroke="#B8FFF1" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#FFF" stroke="#54E0C7" stroke-width="6">
+    <circle cx="76" cy="88" r="18"/>
+    <circle cx="180" cy="136" r="18"/>
+    <circle cx="100" cy="184" r="18"/>
+  </g>
+  <text x="300" y="130" fill="#17152F" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="72" font-weight="750" letter-spacing="-2">CRM Workflows</text>
+  <text x="304" y="184" fill="#5C587B" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="27" font-weight="500">36 evidence-first skills for safer revenue work</text>
+  <rect x="304" y="208" width="108" height="8" rx="4" fill="#6C5CE7"/>
+  <rect x="420" y="208" width="64" height="8" rx="4" fill="#54E0C7"/>
+</svg>

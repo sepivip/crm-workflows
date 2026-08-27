@@ -1,0 +1,6 @@
+interface:
+  display_name: "Team Pipeline"
+  short_description: "Analyze team pipeline without false rankings"
+  default_prompt: "Use $team-pipeline to analyze team pipeline without false rankings."
+policy:
+  allow_implicit_invocation: true

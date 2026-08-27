@@ -1,0 +1,6 @@
+interface:
+  display_name: "Schedule Meeting"
+  short_description: "Prepare meetings with verified participants"
+  default_prompt: "Use $schedule-meeting to prepare meetings with verified participants."
+policy:
+  allow_implicit_invocation: true

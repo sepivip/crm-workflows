@@ -1,0 +1,14 @@
+{
+  "name": "crm-workflows",
+  "description": "36 CRM-neutral, evidence-first sales workflows built on the Agent Skills standard.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Beka Zakaidze",
+    "email": "bekaz@adwise.ge",
+    "url": "https://github.com/sepivip"
+  },
+  "homepage": "https://github.com/sepivip/crm-workflows#readme",
+  "repository": "https://github.com/sepivip/crm-workflows",
+  "license": "MIT",
+  "keywords": ["agent-skills", "crm", "sales", "revenue-operations", "workflows"]
+}

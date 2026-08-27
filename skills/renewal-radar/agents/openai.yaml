@@ -1,0 +1,6 @@
+interface:
+  display_name: "Renewal Radar"
+  short_description: "Surface renewal risk and action windows"
+  default_prompt: "Use $renewal-radar to surface renewal risk and action windows."
+policy:
+  allow_implicit_invocation: true
